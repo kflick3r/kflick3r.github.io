@@ -91,7 +91,7 @@ Built with Python, Streamlit, and Google's Gemini API, the application currently
 
 **The project includes four study tools:** Review Guides, Flashcards, Multiple Choice, and Short Response practice.
 
-**Current Status:** In development. Initial versions of all four study tools are implemented. Current work focuses on adding AI-powered evaluation to Short Response, refining the user experience, and testing the accuracy and usefulness of generated study materials.
+**Current Status:** In development. Initial versions of all four study tools are implemented. The MVP has been accomplished. Next steps will focus testing the accuracy and usefulness of generated study materials, refining the user experience, and deployment.
 
 **Technologies:** Python, Streamlit, Gemini API, Git, JSON
 
