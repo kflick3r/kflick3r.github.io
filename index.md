@@ -6,8 +6,7 @@ permalink: /
 
 Welcome! I'm Kassidy, a computer science student with a background in music and education. I'm currently completing my B.S. in Applied Computer Science at the University of Colorado Boulder and preparing for a career in technology.
 
-This portfolio is a work in progress and will continue to grow as I complete projects, explore career paths, and develop my technical skills.
-
+This portfolio highlights my technical projects, professional development, and experience as I transition into the computer science field.
 
 ## About Me
 
@@ -15,103 +14,179 @@ Before studying computer science, I worked as a music educator and classical voc
 
 I'm particularly interested in software development and exploring how AI and machine learning can be incorporated into useful, user-focused applications.
 
-<details markdown="1">
+<details markdown="1"> <summary>Languages & Technologies</summary>
 
-<summary>Languages & Technologies</summary>
-
-| Category | Technologies |
-|---|---|
-| Programming Languages | Python, C++, JavaScript, SQL |
-| Web Development | HTML, CSS, Flask, Streamlit |
-| AI & Machine Learning | Gemini API, scikit-learn, NLTK, pandas, NumPy |
-| Development Tools | Git, GitHub, Jupyter Notebook, VS Code |
-| Databases | SQLite |
+| Category              | Technologies                                           |
+| --------------------- | ------------------------------------------------------ |
+| Programming Languages | Python, C++, JavaScript, SQL                           |
+| Web Development       | HTML, CSS, Flask, Streamlit                            |
+| AI & Machine Learning | PyTorch, Gemini API, scikit-learn, NLTK, pandas, NumPy |
+| Data Visualization    | Matplotlib, Plotly                                     |
+| Development Tools     | Git, GitHub, Jupyter Notebook, VS Code                 |
+| Databases             | SQLite                                                 |
 
 </details>
 
-## **Resume**
+## Resume
 
 My resume highlights my education, technical skills, project experience, and professional background.
 
 [View my resume →](/assets/files/Kassidy_Flick_Resume.pdf)
 
-
-## **Currently**
+## Currently
 
 - **Studying:** B.S. in Applied Computer Science at CU Boulder
-- **Building:** StudySync, an AI-powered study application using Python, Streamlit, and Gemini
-- **Learning:** Machine Learning, NLP, LLM Application Development, Prompt Engineering, AI Evaluation, and Web Development
+- **Building:** Machine learning and NLP projects exploring musical instrument recognition and lyricist identification
+- **Recently Completed:** StudySync, an AI-powered study application built with Python, Streamlit, and Gemini
 - **Career Focus:** Software Engineering and Applied AI Development
-- **Exploring:** Machine Learning Engineering, LLM Applications, and Responsible AI
 
 ## Education
 
-**University of Colorado Boulder**  
+**University of Colorado Boulder**
 B.S. in Applied Computer Science — Expected May 2027
 
-*Relevant Coursework:* Machine Learning, Natural Language Processing, Data Structures & Algorithms, Algorithms, Linear Algebra, Data Science & Statistics, and Software Development Strategies
+*Relevant Coursework:* Machine Learning, Natural Language Processing, Artificial Intelligence, Data Structures & Algorithms, Algorithms, Linear Algebra, Data Science & Statistics, and Software Development Strategies
 
+## Professional Development Project
 
-## **Professional Development Project**
+During Fall 2026, I've been completing a semester-long professional development project focused on preparing for my transition into the computer science industry.
 
-During Fall 2026, I'm completing a semester-long professional development project focused on preparing for my transition into the computer science industry.
+After researching different career paths, I decided to focus on **Software Engineering** while exploring opportunities in **Applied AI development**.
 
-I began the semester by researching and comparing several career paths. Based on that research, I am focusing on **Software Engineering** and exploring opportunities in **Applied AI development**. I'm particularly interested in building applications that incorporate large language models, machine learning, and natural language processing to solve practical problems.
+### StudySync: Development and Evaluation
 
-#### **Current Phase: Application Development and Evaluation**
+For the technical portion of my project, I developed **StudySync**, an AI-powered study companion that transforms student-provided course materials into interactive study resources.
 
-For the technical portion of my project, I am developing **StudySync: An AI-Powered Study Companion**.
+Using Python, Streamlit, and Google's Gemini API, I built four study modes and implemented AI-generated feedback for written responses. I also tested the application's functionality and generated content before deploying it through Streamlit Community Cloud.
 
-StudySync is an AI-assisted study application designed to turn students' own course materials into personalized study resources and practice activities. For the initial MVP, I am focusing on Natural Language Processing course notes and four study tools: Review Guides, Flashcards, Multiple Choice questions, and Short Response practice.
-
-StudySync is built with Python, Streamlit, and Google's Gemini API. I have implemented initial versions of all four study tools and am now focusing on adding AI-generated feedback to Short Response, evaluating the quality of generated study materials, and refining the overall user experience. Through this project, I am gaining hands-on experience with LLM integration, prompt engineering, structured JSON output, application state management, and AI evaluation.
-
-The initial MVP is intentionally narrow so I can focus on building and evaluating a complete study workflow before considering additional subjects and features.
-
+This project gave me practical experience with LLM integration, prompt engineering, application state management, AI evaluation, and deployment.
 
 [View the StudySync project proposal →](/assets/files/StudySync_Project_Proposal.pdf)
 
+### Weekly Progress
 
-#### **Weekly Progress**
-
-I'm documenting the development of StudySync throughout the semester, including project planning, design decisions, new technologies, implementation, and reflection.
+I've documented my progress throughout the semester, including planning, implementation, testing, and reflections on the development process.
 
 [View my weekly project updates →](/weekly-updates/)
 
+---
 
 ## Projects
 
-### StudySync
+### Featured Projects
 
-**An AI-Powered Study Companion**
+#### StudySync
+**AI-Powered Study Companion**
 
-StudySync is an AI-assisted study application that transforms student-provided course materials into personalized study resources and interactive practice activities.
+Developed and deployed an AI-assisted study application that transforms student-provided course materials into interactive Review Guides, Flashcards, Multiple Choice questions, and Short Response practice.
 
-Built with Python, Streamlit, and Google's Gemini API, the application currently focuses on Natural Language Processing course materials.
+Built with Google's Gemini API, StudySync includes AI-generated feedback for written responses. The completed MVP was tested for functionality and the accuracy and usefulness of generated study materials.
 
-**The project includes four study tools:** Review Guides, Flashcards, Multiple Choice, and Short Response practice.
+**Technologies:** Python, Streamlit, Gemini API, JSON
 
-**Current Status:** In development. Initial versions of all four study tools are implemented. The MVP has been accomplished. Next steps will focus testing the accuracy and usefulness of generated study materials, refining the user experience, and deployment.
+**Key Areas:** LLM Integration, Prompt Engineering, AI Evaluation, Application Development
 
-**Technologies:** Python, Streamlit, Gemini API, Git, JSON
+[Try StudySync →](https://study-sync-study-buddy.streamlit.app/) | [GitHub →](https://github.com/kflick3r/StudySync) | [Development Updates →](/weekly-updates/)
 
-**Key Areas:** LLM Integration, Prompt Engineering, AI Output Evaluation, Interactive Application Development
-
-GitHub: [StudySync](https://github.com/kflick3r/StudySync)
-
-[Follow the weekly development of StudySync →](/weekly-updates/)
-
-### TalentTrail
+#### TalentTrail
 **Career Analysis Tool**
 
-A team-developed web application for exploring and comparing career information.
+Collaborated on a database-backed Flask application for exploring and comparing career information. The project provided experience with full-stack development, Git collaboration, and Agile workflows.
 
-Technologies: Python, Flask, SQLite, HTML/CSS, Git, Jira
+**Technologies:** Python, Flask, SQLite, HTML/CSS, Git, Jira
 
-The project gave me experience working on a larger software project using an Agile workflow, collaborating through Git, and building a database-backed Flask application.
+**Key Areas:** Full-Stack Development, Databases, Team Collaboration
 
-GitHub: [TalentTrail](https://github.com/kflick3r/Talent_Trail)
+[View on GitHub →](https://github.com/kflick3r/Talent_Trail)
 
+#### My Reading Lab
+**Personal Reading Analytics Dashboard**
+
+Developed a Flask application that allows users to upload their Goodreads reading history and explore their reading habits through interactive statistics, visualizations, and library filtering tools.
+
+**Technologies:** Python, Flask, HTML/CSS, JavaScript, pandas, Plotly
+
+**Key Areas:** Full-Stack Development, Data Processing, Data Visualization
+
+[View on GitHub →](https://github.com/kflick3r/My_Reading_Lab)
+
+---
+
+### Machine Learning & AI Projects
+
+#### LunarLander Reinforcement Learning
+**Deep Reinforcement Learning**
+
+Trained and evaluated a Deep Q-Network (DQN) agent in the Gymnasium LunarLander-v3 environment, experimenting with exploration strategies, hyperparameters, and neural network architecture. The final agent achieved an average reward of 125.92 across 20 evaluation episodes.
+
+**Technologies:** Python, PyTorch, Gymnasium, Matplotlib
+
+**Key Areas:** Reinforcement Learning, Neural Networks, Model Evaluation
+
+[View on GitHub →](https://github.com/kflick3r/Intro_to_AI_Final_Flick)
+
+#### Goodreads Book Clustering
+**Unsupervised Machine Learning**
+
+Applied TF-IDF, Truncated SVD, K-means, and hierarchical clustering to identify patterns in book descriptions and compare the resulting clusters with existing genre information.
+
+**Technologies:** Python, scikit-learn, pandas, NumPy
+
+**Key Areas:** Text Vectorization, Dimensionality Reduction, Clustering
+
+[View on GitHub →](https://github.com/cu-cspb-4622-fall-2026/cspb-4622-fall-2026-project-2-kflick3r/blob/main/notebooks/project2_report_final.ipynb)
+
+#### Steam Game Ratings
+**Data Analysis & Machine Learning**
+
+Explored Steam game ratings using data analysis and machine learning techniques to investigate patterns in game data and differences in player ratings.
+
+**Key Areas:** Data Analysis, Machine Learning, Exploratory Data Analysis
+
+[View on GitHub →](https://github.com/cu-cspb-4622-fall-2026/steam-game-ratings-ml)
+
+---
+
+### Web Development Projects
+
+#### Jamaican Me Crazy
+**Interactive Event Website**
+
+Built a Jamaica-themed event website for CodePath's Web Development 101 course, featuring dynamic RSVP functionality, dark mode, interactive navigation, and reduced-motion accessibility controls.
+
+**Technologies:** HTML, CSS, JavaScript
+
+**Key Areas:** Frontend Development, DOM Manipulation, Accessibility
+
+[View on GitHub →](https://github.com/kflick3r/Jamaican_Me_Crazy)
+
+---
+
+### Projects in Progress
+
+#### Musical Instrument Recognition
+**Deep Learning & Audio Classification**
+
+Developing neural network models to classify eight instrument and voice categories using the Medley-solos-DB audio dataset. The project compares neural network approaches using audio features and mel-spectrograms, with a focus on identifying which instruments are most difficult to distinguish.
+
+**Technologies:** Python, PyTorch, librosa, NumPy, Matplotlib
+
+**Key Areas:** Deep Learning, CNNs, Audio Processing, Classification
+
+[View on GitHub →](https://github.com/cu-cspb-4622-fall-2026/cspb-4622-fall-2026-project-3-kflick3r)
+
+#### Musical Theatre Lyricist Identification
+**Natural Language Processing & Authorship Attribution**
+
+Investigating whether NLP models can identify musical theatre lyricists based on their song lyrics. The project compares TF-IDF features with pretrained Transformer embeddings and evaluates generalization using musicals excluded from training.
+
+**Technologies:** Python, scikit-learn, Transformer Embeddings, pandas
+
+**Key Areas:** NLP, Authorship Attribution, Text Classification, Model Evaluation
+
+[View on GitHub →](https://github.com/kflick3r/musical-theater-lyricist-identification)
+
+---
 
 ## Let's Connect
 
@@ -119,5 +194,4 @@ I'm always happy to connect with others in tech, education, music, or anyone els
 
 - **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/kassidy-flick)
 - **GitHub:** [View my GitHub](https://github.com/kflick3r)
-- **Email:** [kassidy.flick11@gmail.com](mailto:kassidy.flick11@gmail.com)
-
+- **Email:** [kassidy.flick11@gmail.com](mailto\:kassidy.flick11@gmail.com)
