@@ -99,7 +99,9 @@ Built with Google's Gemini API, StudySync includes individualized feedback for w
 
 **Key Areas:** LLM Integration, Prompt Engineering, AI Evaluation, Application Development, Deployment
 
-[Try StudySync →](https://study-sync-study-buddy.streamlit.app/) | [GitHub →](https://github.com/kflick3r/StudySync) | [Final Report →](/assets/files/Kassidy_Flick_StudySync_Final_Report.pdf)
+[Try StudySync →](https://study-sync-study-buddy.streamlit.app/)  
+[GitHub →](https://github.com/kflick3r/StudySync)   
+[Final Report →](/assets/files/Kassidy_Flick_StudySync_Final_Report.pdf)  
 
 #### TalentTrail
 **Career Analysis Tool**
